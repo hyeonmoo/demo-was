@@ -1,0 +1,17 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: demo
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ENC(8VLSe9CW6mp9MF4nH9aJEBsD/KwHGn/YCpEHug+AmEEc+JsuAT6IORKV5JFrwrsaQP350hS1/e/wfRxijssIpHfE8QCpFW2wkk4um6duqYfH5Fw90FYA9H5mHDsv1wG5)
+    username: ENC(lROw7CB/rFeU/9nG14rMIjfgLROTZPQbUFVgFgpNqrRXbLq5YWoLVKP0SakJpGQl)
+    password: ENC(cu1OdzSamgWy/tvF7tMd0caUKh4d1eN/WJqk6e8wB3Yf2rh81G7ypO5XeIqFeEzG)
+jasypt:
+  encryptor:
+    algorithm: PBEWITHHMACSHA512ANDAES_256
+    key-obtention-iterations: 1000
+    salt-generator-classname: org.jasypt.salt.RandomSaltGenerator
+    iv-generator-classname: org.jasypt.iv.RandomIvGenerator
+    string-output-type: base64
